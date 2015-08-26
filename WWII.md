@@ -1,5 +1,3 @@
-# WWII
-
 ## Pages
 
 ### `login`
