@@ -5,7 +5,12 @@ git branch -d color # delete color branch
 git checkout -b # create color branch
 ```
 
-## Pull Request response
+## Pull Request
+
+```json
+https://api.github.com/repos/Fork-n-Play/WWII/pulls
+{ title:'first pull request', body:col, head:'petrosh:color', base:'color' }
+```
 
 ```json
 {
