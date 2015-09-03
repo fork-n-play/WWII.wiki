@@ -9,7 +9,7 @@ git checkout -b # create color branch
 
 `https://api.github.com/repos/Fork-n-Play/WWII/pulls`
 
-```json
+```javascript
 {
   title: 'first pull request',
   body: col,
