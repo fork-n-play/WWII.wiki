@@ -7,6 +7,12 @@ git checkout -b # create color branch
 
 ## Pull Request
 
+```coffee
+SREPO.pulls.create({title:'first pull request',body:col,head:'petrosh:color',base:'color'})
+  .then (events) ->
+    console.log events
+```
+
 `https://api.github.com/repos/Fork-n-Play/WWII/pulls`
 
 ```javascript
